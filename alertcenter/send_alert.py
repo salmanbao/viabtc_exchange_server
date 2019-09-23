@@ -1,6 +1,7 @@
 #!/usr/bin/python
 # -*- coding: utf-8 -*-
 
+import utils.session
 import time
 import boto3
 from redis.sentinel import Sentinel
